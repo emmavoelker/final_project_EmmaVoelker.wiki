@@ -2,7 +2,9 @@
 
 ## My Final Link to Shorthand: https://carnegiemellon.shorthandstories.com/arts-education/ 
 
-A few paragraphs that reflects on changes you made since the completion of Part II.  Talk about who you identified as the audience for your final data story.  Include any other information you've used that helped you narrow the focus (e.g. insights from your interviews, personas, etc.).  Note any specific adjustments you made to your final project to make it work for your audience.  Talk about the design decisions you had to make along the way, and reflect on anything in particular that stands out to you that you learned working through the process.  Include any other information that helps round out your data story. 
+Since the completion of part two of the final project, I adjusted some of my intended graphics. Though I was able to find resources to support these ideas, it was difficult to obtain the data necessary to make them meaningful. I have found that the topic of education can be tricky to measure because student test scores are difficult to access. This is understandable, as the more specific a location you are looking into researching, the more sensitive the student information. Individual schools and counties do not release test score information or other sensitive performance statistics, which made some analysis difficult. Rather, I was able to access some national statistics- and local data where necessary- in order to draw meaningful conclusions. 
+
+I identified the audience as being art educators and those who may be passionate about the arts or art education. In order to mimic the audience, I decided on a color scheme that revolved around the basic primary colors and used a rounded font. 
 
 ## Resources Used
 
