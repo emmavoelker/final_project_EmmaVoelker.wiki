@@ -6,7 +6,7 @@ Since the completion of part two of the final project, I adjusted some of my int
 
 I identified the audience as being art educators and those who may be passionate about the arts or art education. In order to mimic the audience, I decided on a color scheme that revolved around the basic primary colors and used a rounded font. 
 
-To go back to the home page, click here:
+To go back to the home page, click here: https://github.com/emmavoelker/final_project_EmmaVoelker/wiki
 To go back to Part Two, click here: https://github.com/emmavoelker/final_project_EmmaVoelker/wiki/Project-Part-Two
 
 ## Resources Used
